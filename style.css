@@ -1,0 +1,20 @@
+nav{
+    background-color: black;
+    color: white;
+    padding: 20px;
+
+}
+.one{
+    display: inline;
+}
+li,ul{
+    display: inline;
+   }
+ul{
+    margin-left: 60%;
+}
+form{
+    text-align: center;
+    margin: 10px;
+    
+}
